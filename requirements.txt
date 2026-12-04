@@ -1,0 +1,9 @@
+torch
+transformers
+sentence-transformers
+faiss-cpu
+pypdf
+gradio
+sentencepiece
+accelerate
+numpy
